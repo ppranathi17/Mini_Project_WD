@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Foodie's Corner</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial;background:#fffaf3;color:#333}
+header{background:#301b14;color:white;padding:22px 8%;display:flex;justify-content:space-between;align-items:center}
+header h1{color:#ffad42}
+nav a{color:white;text-decoration:none;margin:12px;font-size:15px}
+nav a:hover{color:#ffad42}
+.hero{background:linear-gradient(#0008,#0008),url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200') center/cover;text-align:center;color:white;padding:100px 15px}
+.hero h2{font-size:42px;margin-bottom:15px}
+.hero p{font-size:18px}
+.offer{background:#e76f20;color:white;text-align:center;padding:15px}
+.menu{text-align:center;padding:40px 5%}
+.menu h2{font-size:30px;color:#71351f;margin-bottom:10px}
+.menu>p{color:#777;margin-bottom:25px}
+.food-container{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.food{background:white;border-radius:12px;overflow:hidden;box-shadow:0 3px 12px #ddd;transition:0.3s}
+.food:hover{transform:translateY(-7px)}
+.food img{width:100%;height:155px;object-fit:cover}
+.food h3{margin:12px;color:#71351f}
+.food p{color:#777;margin:8px}
+.price{color:#e76f20!important;font-weight:bold;margin-bottom:15px!important}
+.about{background:#f5e4d0;text-align:center;padding:35px 15px;line-height:1.8}
+.contact{text-align:center;padding:30px;line-height:1.8}
+footer{background:#301b14;color:white;text-align:center;padding:18px}
+@media(max-width:800px){
+.food-container{grid-template-columns:repeat(2,1fr)}
+header{flex-direction:column;gap:15px}
+}
+@media(max-width:450px){
+.food-container{grid-template-columns:1fr}
+nav a{margin:7px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🍴 Foodie's Corner</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#menu">Menu</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h2>Delicious Food, Beautiful Moments!</h2>
+<p>Fresh Ingredients | Amazing Taste | Great Service</p>
+</section>
+
+<div class="offer">
+<h3>🎉 Special Offer! Get 20% OFF on Your First Order!</h3>
+</div>
+
+<section class="menu" id="menu">
+<h2>Our Special Menu</h2>
+<p>Explore our delicious and freshly prepared dishes</p>
+
+<div class="food-container">
+
+<div class="food">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgV2p9KzdyZSBfaa-9QswpoddygNBXgsjzPChMGhbFWTTLw9Wnq8LHilWj&s=10">
+<h3>Chicken Biryani</h3>
+<p>Delicious spicy Indian biryani</p>
+<p class="price">₹180</p>
+</div>
+
+<div class="food">
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500">
+<h3>Cheese Pizza</h3>
+<p>Hot and cheesy pizza</p>
+<p class="price">₹150</p>
+</div>
+
+<div class="food">
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500">
+<h3>Veg Burger</h3>
+<p>Fresh and crispy burger</p>
+<p class="price">₹100</p>
+</div>
+
+<div class="food">
+<img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=500">
+<h3>French Fries</h3>
+<p>Crispy golden potato fries</p>
+<p class="price">₹80</p>
+</div>
+
+<div class="food">
+<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500">
+<h3>Healthy Salad</h3>
+<p>Fresh and healthy vegetables</p>
+<p class="price">₹120</p>
+</div>
+
+<div class="food">
+<img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=500">
+<h3>Chocolate Donut</h3>
+<p>Sweet and delicious dessert</p>
+<p class="price">₹70</p>
+</div>
+
+<div class="food">
+<img src="https://images.unsplash.com/photo-1557142046-c704a3adf364?w=500">
+<h3>Ice Cream</h3>
+<p>Cool and creamy dessert</p>
+<p class="price">₹90</p>
+</div>
+
+<div class="food">
+<img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=500">
+<h3>Fresh Mocktail</h3>
+<p>Refreshing fruit drink</p>
+<p class="price">₹110</p>
+</div>
+
+</div>
+</section>
+
+<section class="about" id="about">
+<h2>About Our Restaurant</h2>
+<p>Welcome to Foodie's Corner! We provide delicious,
+fresh and high-quality food at affordable prices.
+Our goal is to make every meal special.</p>
+</section>
+
+<section class="contact" id="contact">
+<h2>Contact Us</h2>
+<p>📍 Vijayawada, Andhra Pradesh</p>
+<p>📧 foodies@gmail.com</p>
+<p>📞 9876543210</p>
+</section>
+
+<footer>
+<p>© 2026 Foodie's Corner | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
